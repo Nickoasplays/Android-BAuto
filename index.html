@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentação do Android BAuto</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h1, h2, h3 {
+            color: #5a5a5a;
+            border-bottom: 2px solid #5a5a5a;
+            padding-bottom: 5px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 2.5em;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        code {
+            background-color: #e2e2e2;
+            padding: 2px 5px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Documentação do Android BAuto</h1>
+        <p><strong>Projeto:</strong> Android BAuto</p>
+        <p><strong>Desenvolvedor:</strong> Nickolas, o Idiota (ou Nickoasplays)</p>
+        <p><strong>Plataforma:</strong> PenguinMod</p>
+
+        ---
+
+        <div class="section">
+            <h2>Visão Geral do Projeto</h2>
+            <p>O <strong>Android BAuto</strong> é um projeto de "Android Auto" criado no PenguinMod. O objetivo é simular as principais funcionalidades de um sistema de entretenimento de carro, como navegação, música, atalhos de aplicativos e um assistente de voz interativo, tudo usando a interface visual do PenguinMod.</p>
+        </div>
+
+        <div class="section">
+            <h2>Funcionalidades</h2>
+            <ul>
+                <li><strong>Waze em desenvolvimento:</strong> Um sistema de navegação que simula o Waze, com rotas, alertas de trânsito e pontos de interesse.</li>
+                <li><strong>Música:</strong> Reprodução de música e controle de volume.</li>
+                <li><strong>Notificações:</strong> Um sistema de notificação que exibe mensagens e alertas na tela.</li>
+                <li><strong>Assistente de voz:</strong> Um assistente de voz em desenvolvimento que responde a comandos.</li>
+                <li><strong>Aplicativos:</strong> Tela com ícones de aplicativos para acesso rápido.</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h3>Waze (em desenvolvimento)</h3>
+            <p>A funcionalidade "Waze" permite simular rotas e exibir avisos de trânsito. O projeto usa variáveis para calcular o tempo de viagem e o número de quilômetros, além de mudar o cenário para representar o trajeto.</p>
+            <img src="[URL_DA_IMAGEM_WAZE]" alt="Tela do Waze no Android BAuto">
+            <p><em>Exemplo da tela do Waze, com a rota em andamento.</em></p>
+        </div>
+        
+        <div class="section">
+            <h3>Notificações</h3>
+            <p>Este recurso permite exibir notificações na tela. Ele é ativado quando uma nova mensagem ou alerta é recebido, aparecendo por alguns segundos antes de desaparecer. É um ótimo modo de manter o usuário informado sem interromper a navegação ou a música.</p>
+            <img src="[URL_DA_IMAGEM_NOTIFICACOES]" alt="Tela de notificações no Android BAuto">
+            <p><em>Exemplo de uma notificação de mensagem.</em></p>
+        </div>
+        
+        <div class="section">
+            <h3>Assistente de voz</h3>
+            <p>O assistente de voz é um dos recursos mais avançados do projeto. Ele usa o bloco <code>perguntar</code> para receber comandos do usuário e, com base na resposta, executa diferentes ações, como abrir aplicativos ou iniciar a navegação. Ainda está em desenvolvimento, mas já é um grande avanço!</p>
+            <p><em>(E fique tranquilo, é difícil integrar uma inteligência artificial como o Gemini em um projeto do PenguinMod, mas a sua tentativa é impressionante!)</em></p>
+            <img src="[URL_DA_IMAGEM_ASSISTENTE]" alt="Tela do assistente no Android BAuto">
+            <p><em>Exemplo de interação com o assistente de voz.</em></p>
+        </div>
+
+        <div class="section">
+            <h2>Como Usar</h2>
+            <p>Para usar o projeto, basta clicar nos ícones na tela principal para navegar entre as diferentes funções. O código é organizado da seguinte forma:</p>
+            <ul>
+                <li><strong>Eventos:</strong> <code>Quando [sprite] é clicado</code> e <code>Quando a mensagem [nome_da_mensagem] for recebida</code>.</li>
+                <li><strong>Variáveis:</strong> <code>rota_ativa</code>, <code>texto_notificacao</code>, <code>comando_voz</code>, etc.</li>
+                <li><strong>Aparência:</strong> Blocos de <code>esconder</code> e <code>mostrar</code> para controlar as diferentes telas e elementos.</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>Agradecimentos</h2>
+            <p>Gostaria de agradecer a comunidade do PenguinMod pelo suporte e a inspiração para criar este projeto!</p>
+        </div>
+    </div>
+</body>
+</html>
